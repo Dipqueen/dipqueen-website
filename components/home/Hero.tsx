@@ -1,91 +1,61 @@
-"use client";
-
-import { useEffect, useRef } from "react";
+import { whatsappLink } from "@/lib/whatsapp";
 
 export default function Hero() {
-  const sectionRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
-
-    let cleanup: (() => void) | undefined;
-
-    (async () => {
-      const [{ gsap }, { ScrollTrigger }] = await Promise.all([
-        import("gsap"),
-        import("gsap/ScrollTrigger"),
-      ]);
-      gsap.registerPlugin(ScrollTrigger);
-
-      const ctx = gsap.context(() => {
-        gsap.to(".hero-parallax", {
-          yPercent: 16,
-          scale: 1.08,
-          ease: "none",
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: "top top",
-            end: "bottom top",
-            scrub: true,
-          },
-        });
-        gsap.to(".hero-copy", {
-          opacity: 0,
-          yPercent: -14,
-          ease: "none",
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: "top top",
-            end: "65% top",
-            scrub: true,
-          },
-        });
-      }, sectionRef);
-
-      cleanup = () => ctx.revert();
-    })();
-
-    return () => cleanup?.();
-  }, []);
-
   return (
-    <section
-      ref={sectionRef}
-      className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden bg-onyx px-6 text-center md:px-16"
-    >
-      <div className="hero-parallax absolute inset-0">
-        <div
-          className="hero-kenburns h-full w-full bg-cover bg-center"
-          style={{ backgroundImage: "url('/finish-bordeaux-wave.jpg')" }}
+    <section className="relative bg-pearl pt-36 md:pt-44" id="top">
+      <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center gap-6 px-6 pb-20 text-center md:px-16 md:pb-28">
+        <img
+          src="/dipqueen-logo-full.png"
+          alt="DipQueen — Premium Finishes. Multi Dipped."
+          className="w-full max-w-[17rem] md:max-w-xs"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-onyx/80 via-onyx/55 to-onyx" />
-      </div>
-
-      <div className="hero-copy relative z-10 flex flex-col items-center gap-6">
-        <span className="eyebrow tracking-[0.35em] animate-fade-up [animation-delay:0ms]">
-          DipQueen
-        </span>
-        <h1 className="font-display text-[clamp(3.2rem,11vw,9.5rem)] leading-[0.92] tracking-tight text-pearl animate-fade-up [animation-delay:120ms]">
-          Beyond the
-          <br />
-          <span className="text-bronze italic">Surface.</span>
-        </h1>
-        <p className="max-w-md text-lg text-pearl/75 animate-fade-up [animation-delay:260ms]">
-          Wij dompelen producten onder in merkidentiteit.
+        <p className="font-display text-xl italic text-bronze md:text-2xl">
+          Jouw merk. Ondergedompeld in exclusiviteit.
         </p>
-        <div className="mt-4 flex flex-wrap justify-center gap-3 animate-fade-up [animation-delay:380ms]">
-          <a href="#offerte" className="btn-primary">
-            Vraag een offerte aan
+        <p className="max-w-xl text-onyx/65 md:text-lg">
+          Via hydro dipping brengen we elk patroon, elke kleur en elk logo aan op vrijwel ieder
+          product — van een klein proefstuk tot een volledige zakelijke serie.
+        </p>
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href={whatsappLink("Hoi DipQueen! Ik wil graag meer weten over de mogelijkheden.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+          >
+            Appen met DipQueen
           </a>
-          <a href="#immersion" className="btn-outline-dark">
-            Bekijk het proces
+          <a href="#wat-we-doen" className="btn-outline-light">
+            Bekijk wat we doen
           </a>
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 animate-fade-up text-pearl/50 [animation-delay:600ms]">
-        <span className="text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+      {/* Golf-overgang naar de bronzen swirl-band, zelfde opbouw als de flyer */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-px text-pearl">
+        <svg
+          viewBox="0 0 1440 100"
+          preserveAspectRatio="none"
+          className="h-10 w-full md:h-16"
+          aria-hidden="true"
+        >
+          <path
+            fill="currentColor"
+            d="M0,32L80,37.3C160,43,320,53,480,48C640,43,800,21,960,16C1120,11,1280,21,1360,26.7L1440,32L1440,100L0,100Z"
+          />
+        </svg>
+      </div>
+
+      <div
+        className="relative flex h-[200px] w-full items-center justify-center bg-cover bg-center md:h-[260px]"
+        style={{ backgroundImage: "url('/hero-swirl.webp')" }}
+      >
+        <div className="absolute inset-0 bg-onyx/20" aria-hidden="true" />
+        <p className="relative z-10 max-w-3xl px-6 text-center text-[0.7rem] uppercase leading-relaxed tracking-[0.22em] text-pearl md:text-sm">
+          Hydro Dipping · Custom Finishes · B2B Solutions
+          <br />
+          Corporate Gifts · Lifestyle · Industrial · Events
+        </p>
       </div>
     </section>
   );

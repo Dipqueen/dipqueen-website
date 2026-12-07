@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bodoni_Moda, Work_Sans } from "next/font/google";
 import CustomCursor from "@/components/ui/CustomCursor";
+import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import "./globals.css";
 
 const display = Bodoni_Moda({
@@ -19,7 +20,7 @@ const body = Work_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "DipQueen | Make it yours",
+  title: "DipQueen | Jouw merk, ondergedompeld in exclusiviteit",
   description:
     "DipQueen transformeert bestaande producten met patronen, prints en designs via hydro dipping. Ontdek de mogelijkheden en check jouw idee.",
 };
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="grain-overlay" aria-hidden="true" />
         <CustomCursor />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

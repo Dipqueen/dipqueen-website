@@ -1,11 +1,10 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Hero from "@/components/home/Hero";
-import ArtOfImmersion from "@/components/home/ArtOfImmersion";
-import Onderdompelen from "@/components/home/Onderdompelen";
-import WhatCanWeDip from "@/components/home/WhatCanWeDip";
-import B2B from "@/components/home/B2B";
-import ProcessTeaser from "@/components/home/ProcessTeaser";
+import WatWeDoen from "@/components/home/WatWeDoen";
+import Proces from "@/components/home/Proces";
+import Showroom from "@/components/home/Showroom";
+import VoorWie from "@/components/home/VoorWie";
 import Offerte from "@/components/home/Offerte";
 
 export default function HomePage() {
@@ -14,11 +13,10 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
-        <ArtOfImmersion />
-        <Onderdompelen />
-        <WhatCanWeDip />
-        <B2B />
-        <ProcessTeaser />
+        <WatWeDoen />
+        <Proces />
+        <Showroom />
+        <VoorWie />
         <Offerte />
       </main>
       <Footer />
