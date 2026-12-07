@@ -9,7 +9,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat met DipQueen via WhatsApp"
-      className="fixed bottom-5 right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_10px_30px_-8px_rgba(0,0,0,0.6)] transition-transform hover:scale-[1.06] md:bottom-7 md:right-7 md:h-16 md:w-16"
+      className="fixed bottom-5 right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-[#2C160F] text-pearl shadow-[0_10px_30px_-8px_rgba(0,0,0,0.6)] transition-transform hover:scale-[1.06] md:bottom-7 md:right-7 md:h-16 md:w-16"
     >
       <svg viewBox="0 0 32 32" className="h-7 w-7 md:h-8 md:w-8" fill="currentColor" aria-hidden="true">
         <path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.24.615 4.335 1.683 6.13L4 29l8.06-1.653A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.818a9.78 9.78 0 0 1-4.993-1.367l-.358-.213-4.783.981.994-4.67-.233-.37A9.77 9.77 0 0 1 5.182 15c0-5.969 4.853-10.818 10.822-10.818S26.826 9.031 26.826 15 21.973 24.818 16.004 24.818Zm5.86-7.47c-.32-.161-1.9-.938-2.195-1.045-.294-.108-.508-.161-.722.161-.213.32-.83 1.045-1.018 1.26-.187.213-.374.24-.694.08-.32-.161-1.351-.498-2.573-1.59-.951-.849-1.594-1.897-1.781-2.218-.187-.32-.02-.494.14-.654.144-.144.32-.374.481-.56.16-.188.213-.321.32-.534.107-.214.053-.401-.027-.561-.08-.161-.722-1.741-.99-2.385-.26-.626-.525-.541-.722-.551l-.615-.011a1.18 1.18 0 0 0-.855.4c-.294.32-1.122 1.097-1.122 2.676 0 1.579 1.149 3.105 1.309 3.319.16.213 2.262 3.455 5.482 4.843.766.33 1.364.528 1.83.676.769.245 1.469.21 2.022.127.617-.092 1.9-.776 2.168-1.527.267-.75.267-1.393.187-1.527-.08-.133-.294-.213-.614-.374Z"/>
