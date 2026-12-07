@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center gap-6 px-6 pb-20 text-center md:px-16 md:pb-28">
         <img
           src="/dipqueen-logo-full.png"
-          alt="DipQueen — Premium Finishes. Multi Dipped."
+          alt="DipQueen, Premium Finishes. Multi Dipped."
           className="w-full max-w-[17rem] md:max-w-xs"
         />
         <p className="font-display text-xl italic text-bronze md:text-2xl">
@@ -14,7 +14,7 @@ export default function Hero() {
         </p>
         <p className="max-w-xl text-onyx/65 md:text-lg">
           Via hydro dipping brengen we elk patroon, elke kleur en elk logo aan op vrijwel ieder
-          product — van een klein proefstuk tot een volledige zakelijke serie.
+          product, van een klein proefstuk tot een volledige zakelijke serie.
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-center gap-4">
           <a

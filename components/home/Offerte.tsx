@@ -68,7 +68,7 @@ export default function Offerte() {
               Jouw aanvraag is binnen onder nummer <span className="font-display text-xl">{aanvraagnummer}</span>.
             </p>
             <p className="text-pearl/60 text-sm">
-              Dit is nog geen bestelling — we bekijken je idee persoonlijk en laten weten wat
+              Dit is nog geen bestelling. We bekijken je idee persoonlijk en laten weten wat
               mogelijk is.
             </p>
           </div>

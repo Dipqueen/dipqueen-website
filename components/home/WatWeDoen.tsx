@@ -4,7 +4,7 @@ const DIENSTEN = [
   {
     titel: "Hydro Dipping",
     tekst:
-      "De techniek zelf: via water brengen we een patroon of print aan op vrijwel elk vormgegeven oppervlak — geen spuitbus, geen sticker.",
+      "De techniek zelf: via water brengen we een patroon of print aan op vrijwel elk vormgegeven oppervlak, niet via een spuitbus of sticker.",
   },
   {
     titel: "Custom Finishes",
