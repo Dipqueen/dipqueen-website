@@ -48,7 +48,7 @@ export default function Showroom() {
     <section id="showroom" className="scroll-mt-20 bg-white px-6 py-24 md:px-16 md:py-32">
       <div className="mx-auto max-w-4xl text-center">
         <Reveal>
-          <span className="eyebrow">More is possible</span>
+          <span className="eyebrow">Showroom</span>
         </Reveal>
         <Reveal delay={80}>
           <h2 className="mt-2 font-display text-4xl leading-tight text-onyx md:text-5xl">
