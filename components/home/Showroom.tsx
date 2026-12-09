@@ -60,7 +60,7 @@ export default function Showroom() {
       <div className="mx-auto mt-16 grid max-w-5xl grid-cols-1 gap-8 sm:grid-cols-2">
         {CATEGORIEEN.map((c, i) => (
           <Reveal key={c.naam} delay={i * 70}>
-            <a href="#offerte" className="group block">
+            <div className="group block">
               <div className="relative h-64 w-full overflow-hidden md:h-72">
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -74,7 +74,7 @@ export default function Showroom() {
                 </div>
               </div>
               <p className="mt-3 text-sm text-onyx/60">{c.beschrijving}</p>
-            </a>
+            </div>
           </Reveal>
         ))}
       </div>
