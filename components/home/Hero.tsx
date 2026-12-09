@@ -13,9 +13,10 @@ export default function Hero() {
           Jouw merk. Ondergedompeld in exclusiviteit.
         </p>
         <p className="max-w-xl text-onyx/65 md:text-lg">
-          Elk patroon, elke kleur, elk logo: wij brengen het met hydro dipping aan op vrijwel
-          ieder product. Van een enkel proefstuk tot een complete zakelijke serie, altijd met een
-          afwerking die exclusief aanvoelt.
+          Wij zien mogelijkheden waar anderen een eindproduct zien. Met innovatieve
+          hydrodiptechnieken transformeren wij alledaagse producten tot unieke, onderscheidende
+          merkobjecten. Van een subtiel detail tot een complete productlijn. Jouw identiteit, onze
+          creativiteit.
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-center gap-4">
           <a
@@ -24,10 +25,10 @@ export default function Hero() {
             rel="noopener noreferrer"
             className="btn-primary"
           >
-            Appen met DipQueen
+            Start jouw project
           </a>
           <a href="#wat-we-doen" className="btn-outline-light">
-            Bekijk wat we doen
+            Ontdek de mogelijkheden
           </a>
         </div>
       </div>

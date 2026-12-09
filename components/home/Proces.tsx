@@ -5,28 +5,33 @@ import Reveal from "@/components/ui/Reveal";
 const STAPPEN = [
   {
     nr: "01",
-    titel: "Prep",
-    tekst: "Het product wordt gereinigd, ontvet en waar nodig licht geschuurd zodat de dip-film overal goed hecht.",
+    titel: "Create",
+    tekst: "Samen vertalen we jouw idee naar een passend design en een unieke finish.",
   },
   {
     nr: "02",
-    titel: "Base",
-    tekst: "Een dekkende basislaag wordt aangebracht: de ondergrond waarop het patroon straks zichtbaar wordt.",
+    titel: "Prepare",
+    tekst: "We bereiden het product zorgvuldig voor op de gewenste afwerking.",
   },
   {
     nr: "03",
-    titel: "Film",
-    tekst: "Een speciale hydrografische film met het gekozen patroon wordt op het wateroppervlak gelegd en geactiveerd.",
+    titel: "Base",
+    tekst: "De basiskleur vormt het fundament van het uiteindelijke design.",
   },
   {
     nr: "04",
     titel: "Dip",
-    tekst: "Het product wordt door de film heen het water in gedompeld. De film legt zich naadloos om elke vorm.",
+    tekst: "Het patroon wordt met watertransfertechniek op het product aangebracht.",
   },
   {
     nr: "05",
     titel: "Finish",
-    tekst: "Na het spoelen en drogen krijgt het product een beschermende, UV-bestendige lak, klaar voor gebruik.",
+    tekst: "Een passende beschermende laklaag zorgt voor de gewenste uitstraling en bescherming.",
+  },
+  {
+    nr: "06",
+    titel: "Quality",
+    tekst: "Ieder product wordt gecontroleerd voordat het onze productie verlaat.",
   },
 ];
 
@@ -40,7 +45,7 @@ export default function Proces() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-2 font-display text-4xl leading-tight text-onyx md:text-5xl">
-              Van kaal naar gedipt.
+              From imagination to realization.
             </h2>
           </Reveal>
         </div>

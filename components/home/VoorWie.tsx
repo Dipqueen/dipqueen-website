@@ -24,15 +24,24 @@ export default function VoorWie() {
         </Reveal>
         <Reveal delay={80}>
           <h2 className="mt-2 font-display text-4xl leading-tight text-onyx md:text-5xl">
-            Jouw product. Jouw merk. Anything but standard.
+            Your brand. <span className="italic text-bronze">Our creativity.</span>
           </h2>
         </Reveal>
         <Reveal delay={140}>
-          <p className="mx-auto mt-5 max-w-xl text-onyx/65">
-            Wij helpen bedrijven om bestaande producten visueel onderdeel van hun merk te maken,
-            met branded productseries, custom patterns, logo-integratie, limited editions en
-            prototypes. Van kleine oplages tot grotere series.
-          </p>
+          <div className="mx-auto mt-5 flex flex-col gap-4 text-onyx/65">
+            <p>Waarom kiezen voor standaard als jouw merk allesbehalve standaard is?</p>
+            <p>
+              DipQueen is de creatieve productiepartner voor bedrijven die hun producten naar een
+              hoger niveau willen tillen. Wij combineren merkidentiteit, design en innovatieve
+              productietechnieken tot onderscheidende producten.
+            </p>
+            <p>
+              Of het nu gaat om een nieuw productconcept, een exclusieve limited edition of een
+              complete branded productlijn: wij denken mee vanaf het eerste idee tot het
+              eindresultaat.
+            </p>
+            <p>Geen standaardoplossingen, maar mogelijkheden op maat.</p>
+          </div>
         </Reveal>
       </div>
 
@@ -47,7 +56,10 @@ export default function VoorWie() {
         ))}
       </div>
 
-      <div className="mt-12 flex justify-center">
+      <div className="mt-12 flex flex-col items-center gap-5">
+        <p className="font-display text-xl italic text-bronze md:text-2xl">
+          Let's create something extraordinary.
+        </p>
         <a href="#offerte" className="btn-primary">
           Bespreek jouw product
         </a>

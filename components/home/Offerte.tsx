@@ -46,18 +46,25 @@ export default function Offerte() {
   return (
     <section id="offerte" className="scroll-mt-24 bg-bordeaux px-6 md:px-16 py-24 md:py-28 flex flex-col items-center">
       <Reveal>
-        <span className="eyebrow text-pearl/70">Klaar om te dippen?</span>
+        <span className="eyebrow text-pearl/70">Contact</span>
       </Reveal>
       <Reveal delay={80}>
         <h2 className="font-display text-4xl md:text-5xl text-pearl mb-3 text-center">
-          Vraag een offerte aan
+          What if we dipped it?
         </h2>
       </Reveal>
       <Reveal delay={140}>
-        <p className="text-pearl/75 max-w-md text-center mb-10">
-          Niet alles kan gedipt worden. Maar veel meer dan je denkt. Vertel ons kort over je idee,
-          we nemen binnen enkele werkdagen contact op.
-        </p>
+        <div className="text-pearl/75 max-w-md text-center mb-10 flex flex-col gap-3">
+          <p>
+            Een idee, een bestaand product of een creatief concept waarvan je niet weet of het
+            mogelijk is?
+          </p>
+          <p>
+            Wij denken graag met je mee. Want de mooiste projecten beginnen vaak met een simpele
+            vraag: wat als?
+          </p>
+          <p className="italic text-pearl/90">More is possible.</p>
+        </div>
       </Reveal>
 
       {aanvraagnummer ? (
@@ -160,7 +167,7 @@ export default function Offerte() {
             {fout && <p className="text-pearl text-sm">{fout}</p>}
 
             <button type="submit" className="btn-primary mt-2" disabled={!geldig || verzenden}>
-              {verzenden ? "Versturen…" : "Offerte aanvragen"}
+              {verzenden ? "Versturen…" : "Laten we iets creëren"}
             </button>
           </form>
         </Reveal>
