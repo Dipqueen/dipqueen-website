@@ -50,36 +50,18 @@ export default function Proces() {
           </Reveal>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-12 md:grid-cols-5 md:gap-10">
-          <div className="flex flex-col gap-10 md:col-span-3">
-            {STAPPEN.map((s, i) => (
-              <Reveal key={s.nr} delay={i * 60}>
-                <div className="flex gap-5 md:gap-7">
-                  <span className="w-12 shrink-0 font-display text-2xl text-bronze">{s.nr}</span>
-                  <div>
-                    <h3 className="font-display text-xl text-onyx">{s.titel}</h3>
-                    <p className="mt-1.5 max-w-md text-onyx/65">{s.tekst}</p>
-                  </div>
+        <div className="mt-16 grid grid-cols-1 gap-x-14 gap-y-10 sm:grid-cols-2">
+          {STAPPEN.map((s, i) => (
+            <Reveal key={s.nr} delay={i * 60}>
+              <div className="flex gap-5 md:gap-7">
+                <span className="w-12 shrink-0 font-display text-2xl text-bronze">{s.nr}</span>
+                <div>
+                  <h3 className="font-display text-xl text-onyx">{s.titel}</h3>
+                  <p className="mt-1.5 max-w-md text-onyx/65">{s.tekst}</p>
                 </div>
-              </Reveal>
-            ))}
-          </div>
-
-          <Reveal delay={120}>
-            <div className="md:col-span-2">
-              <video
-                className="w-full rounded-sm shadow-[0_30px_80px_-24px_rgba(13,13,13,0.35)]"
-                src="/dip-hero-loop.mp4"
-                poster="/dip-process-poster.jpg"
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="auto"
-                onCanPlay={(e) => e.currentTarget.play().catch(() => {})}
-              />
-            </div>
-          </Reveal>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

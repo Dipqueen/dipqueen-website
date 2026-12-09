@@ -7,11 +7,11 @@ const PIJLERS = [
   },
   {
     titel: "Logo-integratie",
-    tekst: "Jouw logo of merknaam verwerkt in het patroon zelf, niet als sticker erbovenop.",
+    tekst: "Jouw logo of merknaam volledig verwerkt in het patroon zelf, voor een naadloze merkbeleving.",
   },
   {
     titel: "Limited editions",
-    tekst: "Kleine oplages voor events, campagnes of relatiegeschenken die opvallen.",
+    tekst: "Kleine en grote oplages voor events, campagnes of relatiegeschenken die opvallen.",
   },
 ];
 
