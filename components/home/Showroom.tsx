@@ -29,7 +29,7 @@ const CATEGORIEEN: Categorie[] = [
   },
   {
     nummer: "03",
-    naam: "Toolcover",
+    naam: "Gereedschap",
     finish: "Carbon Tactical",
     beschrijving: "Functionele afwerkingen voor gereedschap en technische producten, slijtvast en herkenbaar.",
     afbeelding: "/finish-carbon.jpg",

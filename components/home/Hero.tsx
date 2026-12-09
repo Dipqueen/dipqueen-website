@@ -13,8 +13,9 @@ export default function Hero() {
           Jouw merk. Ondergedompeld in exclusiviteit.
         </p>
         <p className="max-w-xl text-onyx/65 md:text-lg">
-          Via hydro dipping brengen we elk patroon, elke kleur en elk logo aan op vrijwel ieder
-          product, van een klein proefstuk tot een volledige zakelijke serie.
+          Elk patroon, elke kleur, elk logo: wij brengen het met hydro dipping aan op vrijwel
+          ieder product. Van een enkel proefstuk tot een complete zakelijke serie, altijd met een
+          afwerking die exclusief aanvoelt.
         </p>
         <div className="mt-2 flex flex-wrap items-center justify-center gap-4">
           <a
